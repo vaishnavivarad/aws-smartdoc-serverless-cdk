@@ -1,0 +1,16 @@
+# Dependencies & Build Artifacts
+node_modules/
+__pycache__/
+*.pyc
+cdk.out/
+.venv/
+venv/
+.env
+
+# Large legacy zip & unrelated presentation files
+deployment.zip
+FlowSentrix*
+*.pptx
+*.docx
+.DS_Store
+Thumbs.db
