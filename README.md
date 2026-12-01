@@ -1,6 +1,3 @@
-# SmartDoc Cloud: Event-Driven Serverless Document Processing Pipeline (AWS CDK)
-
-An industry-grade, **100% Serverless ($0.00 Free Tier)** automated document processing, security filtering, and smart compression pipeline built on **Amazon Web Services (AWS)** using **AWS Cloud Development Kit (AWS CDK)**.
 
 🌐 **Live AWS Cloud Portal:** `https://jr4awbjwyt7onjjomf3ggh36h40gewsy.lambda-url.us-east-1.on.aws/`
 
@@ -46,36 +43,4 @@ aws-doc-processor/
 
 ---
 
-## 🤝 Teammate Setup & Collaboration Guide
 
-### 1. Clone the Repository
-```bash
-git clone https://github.com/vaishnavivarad/aws-smartdoc-serverless-cdk.git
-cd aws-smartdoc-serverless-cdk
-```
-
-### 2. Run the Web Portal Locally (Optional)
-```bash
-npm install
-npm start
-# Open http://localhost:3000 in your browser
-```
-
-### 3. Deploy Changes to AWS Lambda (Fast 10-Second Update)
-After editing `dashboard.html` or `lambda_function.py`, repackage `website-deploy.zip`:
-```powershell
-Compress-Archive -Path "lambda_function.py","dashboard.html" -DestinationPath "website-deploy.zip" -Force
-```
-Then upload `website-deploy.zip` inside **AWS Lambda ➔ `ServerlessDocumentProcessor` ➔ Upload from ➔ `.zip file` ➔ Save**.
-
-### 4. Deploy Infrastructure via AWS CDK Toolkit
-```bash
-pip install -r requirements.txt
-cdk synth
-cdk deploy
-```
-
----
-
-## 💰 Cost Guarantee
-100% Serverless & Pay-Per-Use (Lambda, DynamoDB On-Demand, SQS, SNS, Cognito, Step Functions, and S3 SSE-S3 Encryption) — **$0.00/month** within AWS Always Free / Free Tier limits.
